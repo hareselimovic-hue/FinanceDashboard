@@ -3688,5 +3688,157 @@
    "total": 10.0,
    "owner": -10.0
   }
+ ],
+ "srm_inc_2026_11": [
+  {
+   "prop": "A1 apartman Bentbaša",
+   "agency": 148.7409,
+   "rentlio": 0.0,
+   "total": 148.7409,
+   "owner": 347.062,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Apartman Aerodrom",
+   "agency": 36.4911,
+   "rentlio": 10.0,
+   "total": 46.4911,
+   "owner": 75.1459,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Apartman Boccone",
+   "agency": 92.3681,
+   "rentlio": 10.0,
+   "total": 102.3681,
+   "owner": 205.5255,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Apartman Loft",
+   "agency": 499.2567,
+   "rentlio": 9.78,
+   "total": 509.0359,
+   "owner": 1155.1533,
+   "addfees": 63.2907
+  },
+  {
+   "prop": "Apartment Cable car",
+   "agency": 117.1057,
+   "rentlio": 10.0,
+   "total": 127.1057,
+   "owner": 263.2467,
+   "addfees": 41.8939
+  },
+  {
+   "prop": "Apartment Jezero",
+   "agency": 48.1134,
+   "rentlio": 10.0,
+   "total": 58.1134,
+   "owner": 102.2646,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Avenija Comfort",
+   "agency": 531.9858,
+   "rentlio": 0.0,
+   "total": 531.9858,
+   "owner": 1032.6782,
+   "addfees": 0.0
+  },
+  {
+   "prop": "City Hall apartment",
+   "agency": 242.9188,
+   "rentlio": 10.0,
+   "total": 252.9188,
+   "owner": 556.8105,
+   "addfees": 25.6605
+  },
+  {
+   "prop": "City View apartment - Isevića Sokak",
+   "agency": 42.1432,
+   "rentlio": 10.0,
+   "total": 52.1432,
+   "owner": 88.3342,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Cozy 1bdr - Bulevar",
+   "agency": 84.822,
+   "rentlio": 10.0,
+   "total": 94.822,
+   "owner": 187.9179,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Cozy 1bdr apartment Skenderija",
+   "agency": 146.6872,
+   "rentlio": 10.0,
+   "total": 156.6872,
+   "owner": 332.2702,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Cozy Coco",
+   "agency": 410.7243,
+   "rentlio": 10.0,
+   "total": 420.7243,
+   "owner": 948.3567,
+   "addfees": 0.0
+  },
+  {
+   "prop": "Cozy apartment Marijin Dvor",
+   "agency": 199.8232,
+   "rentlio": 10.0,
+   "total": 209.8232,
+   "owner": 456.2542,
+   "addfees": 65.2465
+  },
+  {
+   "prop": "Five points - Studio II",
+   "agency": 20.6536,
+   "rentlio": 0.0,
+   "total": 20.6536,
+   "owner": 61.9607,
+   "addfees": 13.769
+  },
+  {
+   "prop": "Grbavica Lux",
+   "agency": 154.3286,
+   "rentlio": 10.0,
+   "total": 164.3286,
+   "owner": 350.1001,
+   "addfees": 41.6983
+  },
+  {
+   "prop": "Luxury Skenderija",
+   "agency": 236.0702,
+   "rentlio": 10.0,
+   "total": 246.0702,
+   "owner": 540.8306,
+   "addfees": 31.9191
+  },
+  {
+   "prop": "Sarajevo Waves",
+   "agency": 229.3584,
+   "rentlio": 10.0,
+   "total": 239.3584,
+   "owner": 501.1697,
+   "addfees": 0.0
+  },
+  {
+   "prop": "_bentbasa_rentlio",
+   "agency": 0,
+   "rentlio": 10.0,
+   "total": 10.0,
+   "owner": -10.0
+  },
+  {
+   "prop": "_fivepoints_rentlio",
+   "agency": 0,
+   "rentlio": 20.0,
+   "total": 20.0,
+   "owner": -20.0
+  }
  ]
 }
